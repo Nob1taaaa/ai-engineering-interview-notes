@@ -21,7 +21,7 @@ flowchart LR
   C --> D[Interview practice]
 ```
 
-**Code and runnable project recipes:** [AI Engineering Toolkit](https://github.com/Nob1taaaa/ai-engineering-toolkit) is a separate repository.
+**Code and runnable project recipes:** [AI Engineering Toolkit](https://github.com/tashudev/ai-engineering-toolkit) is a separate repository.
 
 ## Primary references
 
